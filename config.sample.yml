@@ -1,0 +1,29 @@
+# Rename this file to `config.yml` and fill in your values.
+# Never commit your real `config.yml` to git.
+spotify:
+  client_id: "YOUR_SPOTIFY_CLIENT_ID"
+  client_secret: "YOUR_SPOTIFY_CLIENT_SECRET"
+  # Choose ONE of these and use the same value in the Spotify Developer Dashboard:
+  # - Loopback (easier, if Spotify allows HTTP in your account):
+  # redirect_uri: "http://127.0.0.1:8888/callback"
+  # - Ngrok (HTTPS via tunnel). Keep ngrok running and paste the forwarding URL here:
+  redirect_uri: "https://YOUR-NGROK-SUBDOMAIN.ngrok-free.app/callback"
+  # A playlist ID (37i9dQZF...) or a full URL
+  playlist: "https://open.spotify.com/playlist/XXXXXXXXXXXXXXX"
+
+navidrome:
+  base_url: "http://YOUR_LOCAL_Navidrome_HOST:4533/rest"   # must end with /rest
+  username: "nd_user"
+  password: "nd_password_or_app_token"
+  client_name: "ndsync"
+  api_version: "1.16.1"
+  target_playlist: "My Synced Playlist"
+
+matching:
+  min_title_score: 85
+  min_artist_score: 80
+  max_duration_diff_ms: 5000    # ±5s tolerance
+
+logging:
+  not_found_csv: "pendientes.csv"
+  added_csv: "anadidos.csv"
