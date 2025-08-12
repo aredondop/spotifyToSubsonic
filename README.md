@@ -38,7 +38,7 @@ spotifyToSubsonic/
 Clona el repo y entra al directorio:
 
 ```powershell
-git clone https://github.com/TU_USUARIO/spotifyToSubsonic.git
+git clone https://github.com/aredondop/spotifyToSubsonic.git
 cd spotifyToSubsonic
 ```
 
