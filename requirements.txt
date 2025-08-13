@@ -1,5 +1,5 @@
-spotipy
-requests
-rapidfuzz
-pyyaml
-python-slugify
+spotipy>=2.23
+requests>=2.31
+urllib3>=1.26
+rapidfuzz>=3.0
+PyYAML>=6.0

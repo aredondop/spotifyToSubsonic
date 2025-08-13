@@ -1,0 +1,20 @@
+* text=auto
+
+# Fuerza LF para texto/código
+*.py             text eol=lf
+*.md             text eol=lf
+*.yml            text eol=lf
+*.yaml           text eol=lf
+*.gitignore      text eol=lf
+*.gitattributes  text eol=lf
+requirements.txt text eol=lf
+*.m3u            text eol=lf
+
+# Binarios
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.mp3  binary
