@@ -1,0 +1,41 @@
+@'
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+*.dylib
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Tools & caches
+.cache*
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDEs/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build/Dist
+build/
+dist/
+*.spec
+
+# Project-specific
+config.yml
+*.csv
+*.log
+
+# Ngrok
+.ngrok2/
+'@ | Out-File -Encoding utf8 .gitignore
